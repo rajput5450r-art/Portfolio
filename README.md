@@ -19,7 +19,7 @@
             color: #333;
             background-color: #f8f9fa;
         }
-
+ 
         /* Header Styling */
         header {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
